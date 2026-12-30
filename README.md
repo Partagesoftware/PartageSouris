@@ -21,7 +21,7 @@
 
 ## 🇫🇷 Français — Qu'est-ce que PartageSouris ?
 
-**PartageSouris** est un utilitaire **Windows 10/11 gratuit et portable** (aucune installation, aucun compte) pour **jouer à deux à distance sur un jeu solo** (*Professeur Layton, Ace Attorney, Balatro, Slay the Spire, jeux d'énigmes, visual novels*) ou **guider un proche sur PC**.
+**PartageSouris** est un utilitaire **Windows 10/11 gratuit et portable** (aucune installation, aucun compte) pour **jouer à deux à distance sur un jeu solo** (*jeux d'énigmes, jeux de cartes, visual novels, point-and-click*) ou **guider un proche sur PC**.
 
 ### Deux modes inclus
 1. **Diffuseur HD Direct P2P (Navigateur — 1080p 60 FPS)**  
